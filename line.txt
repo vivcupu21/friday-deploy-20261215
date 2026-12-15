@@ -1,0 +1,1 @@
+I deployed Friday at 4:59 and told the canary to sing if it broke; by 5:03 it had dropped a full album and entered witness protection.
